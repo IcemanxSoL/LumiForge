@@ -4,8 +4,8 @@ WoW Forever add-on updater for Icemanxsol's add-ons.
 
 ## Download & Install (Windows)
 
-- **[Download LumiForge.zip (Portable — Recommended)](https://github.com/IcemanxSoL/LumiForge/releases/download/beta-2026-12-19e/LumiForge.zip)** — unzip it anywhere and run `LumiForge.exe`. No installer needed.
-- **[Download LumiForge.exe](https://github.com/IcemanxSoL/LumiForge/releases/download/beta-2026-12-19e/LumiForge.exe)** — direct download of the program if you'd rather skip the zip.
+- **[Download LumiForge.zip (Portable — Recommended)](https://github.com/IcemanxSoL/LumiForge/releases/download/beta-2026-12-20a/LumiForge.zip)** — unzip it anywhere and run `LumiForge.exe`. No installer needed.
+- **[Download LumiForge.exe](https://github.com/IcemanxSoL/LumiForge/releases/download/beta-2026-12-20a/LumiForge.exe)** — direct download of the program if you'd rather skip the zip.
 
 > **Note:** Do not use GitHub's green **Code → Download ZIP** button—that only downloads this README, not LumiForge.
 >
